@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة rabbitmq_admin للغة APL
 
 مكتبة rabbitmq_admin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rabbitmq_admin`.
